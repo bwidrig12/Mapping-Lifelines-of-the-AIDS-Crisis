@@ -218,68 +218,404 @@ ${i}`),b(i)}function $e(n,e=!1){return Qo(Lo(n),An(),Pn(),e)}class Ko extends fe
 </script><style>
 :root{--font-monospace: ui-monospace, Menlo, Monaco, "Cascadia Mono", "Segoe UI Mono", "Roboto Mono", "Oxygen Mono", "Ubuntu Monospace", "Source Code Pro", "Fira Mono", "Droid Sans Mono", "Courier New", monospace;--font-system: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif}*{box-sizing:border-box}body{margin:0;padding:0}code{font-family:var(--font-monospace)}img{max-width:100%;height:auto}input[type=text],select{padding:.25em}noscript{align-items:center;background:black;color:#fff;display:flex;height:100vh;font-family:var(--font-system);justify-content:center;width:100vw}pre{font-family:var(--font-monospace);white-space:pre-wrap}tw-storydata{display:none}body.backstage-visible #backdrop{max-width:67vw}backstage-sidebar{--backstage-grid: 10px;background:var(--color-gray-2);border-left:1px solid var(--color-gray-3);bottom:0;color:var(--color-gray-5);display:block;font-family:var(--font-system);font-size:13px;position:fixed;top:0;right:0;width:33vw}backstage-sidebar .content{overflow:auto;padding:var(--backstage-grid);height:100%;width:100%}backstage-sidebar[collapsed]{width:0}backstage-sidebar button[data-toggle-collapsed]{background:var(--color-gray-2);border-bottom:1px solid var(--color-gray-3);border-left:1px solid var(--color-gray-3);border-right:none;border-top:1px solid var(--color-gray-3);border-radius:60px 0 0 60px;color:var(--color-gray-5);font-size:20px;height:60px;min-width:30px;padding:0;position:absolute;top:50%;left:-30px;transform:translateY(-50%);width:30px}backstage-sidebar button[data-toggle-collapsed]:hover{background:var(--color-gray-1);cursor:pointer}backstage-sidebar button{background:var(--color-gray-1);border:1px solid var(--color-gray-3);border-radius:var(--backstage-grid);color:var(--color-gray-5);cursor:pointer;font-size:100%;min-width:40px;padding:calc(var(--backstage-grid) / 2)}backstage-sidebar button:disabled{color:var(--color-gray-3);cursor:not-allowed}backstage-sidebar button:not(:disabled):hover{background:white}backstage-sidebar details summary{cursor:pointer;font-size:110%;font-variant:small-caps;padding:calc(var(--backstage-grid) / 2) 0;text-transform:lowercase}backstage-sidebar input,backstage-sidebar textarea{background:var(--color-gray-1);border:1px solid var(--color-gray-3);color:var(--color-gray-5);font:100% var(--font-system);padding:calc(var(--backstage-grid) / 2)}backstage-sidebar table{max-width:100%;width:100%}backstage-history-table button{display:block;width:100%}backstage-history-table table{border-collapse:collapse;margin:var(--backstage-grid) 0;table-layout:fixed}backstage-history-table thead{height:1px;left:-10000px;overflow:hidden;position:absolute;top:auto;width:1px}backstage-history-table tr:not(:last-child){border-bottom:1px solid var(--oc-gray-8)}backstage-history-table td{text-overflow:ellipsis;overflow-wrap:break-word;padding:calc(var(--backstage-grid) / 2);vertical-align:top}backstage-history-table td:first-child{border-right:1px solid var(--oc-gray-8);width:45%}backstage-notes label{display:block;margin-top:var(--backstage-grid)}backstage-notes textarea{height:10em;margin:var(--backstage-grid) 0;width:100%}backstage-notes .actions{display:flex;gap:var(--backstage-grid)}backstage-notes .actions button{flex-grow:1}backstage-state-snapshots button[data-add-snapshot]{width:100%}backstage-state-snapshots .snapshot-button{display:flex;margin-bottom:var(--backstage-grid)}backstage-state-snapshots .snapshot-button [data-restore]{flex-grow:1;border-right-color:var(--oc-gray-4);border-bottom-right-radius:0;border-top-right-radius:0}backstage-state-snapshots .snapshot-button [data-remove]{border-left:none;border-bottom-left-radius:0;border-top-left-radius:0}backstage-state-variables .variables{display:flex;flex-direction:column;gap:calc(var(--backstage-grid) / 2);margin:calc(var(--backstage-grid)) 0}backstage-state-variables .variables label{align-items:center;display:grid;gap:var(--backstage-grid);grid-template-columns:15em 1fr}backstage-style-config textarea{height:10em;margin:var(--backstage-grid) 0;width:100%}backstage-style-group label{display:grid;gap:.25em;margin-bottom:.5em}backstage-style-theme p{margin:0 0 .5em}backstage-tab{border-left:1px solid var(--color-gray-3);cursor:pointer;flex-grow:1;padding:calc(var(--backstage-grid) / 2);text-align:center}backstage-tab:hover{background:white}backstage-tab:first-child{border-left:none;border-bottom-left-radius:var(--backstage-grid);border-top-left-radius:var(--backstage-grid)}backstage-tab:last-child{border-bottom-right-radius:var(--backstage-grid);border-top-right-radius:var(--backstage-grid)}backstage-tab[aria-selected=true]{background-color:#fff;cursor:default;font-weight:700}backstage-tab-panel{display:block;padding:calc(var(--backstage-grid) / 2) 0}backstage-tab-panel[hidden]{display:none}backstage-tabs{background:var(--color-gray-1);border:1px solid var(--color-gray-3);border-radius:var(--backstage-grid);display:flex}backstage-variable-input input{display:inline-block;width:100%}#backdrop{align-items:center;background-color:var(--backdrop-color);display:flex;justify-content:center;min-height:100vh}#page>header,#page>footer{display:flex;justify-content:space-between}#page>header[hidden],#page>footer[hidden]{border:none}#page>header .center,#page>footer .center{text-align:center}#page>header .right,#page>footer .right{text-align:right}#page>footer{background-color:var(--page-footer-background-color);border-top:var(--page-footer-border);color:var(--page-footer-color);font-family:var(--page-footer-font-family);font-size:var(--page-footer-font-size);font-style:var(--page-footer-font-style);font-variant:var(--page-footer-font-variant);font-weight:var(--page-footer-font-weight);text-decoration:var(--page-footer-text-decoration);text-decoration-color:var(--page-footer-text-decoration-color);text-transform:var(--page-footer-text-transform)}#page>footer .link{background-color:var(--page-footer-link-background-color);color:var(--page-footer-link-color);font-family:var(--page-footer-link-font-family);font-size:var(--page-footer-link-font-size);font-style:var(--page-footer-link-font-style);font-variant:var(--page-footer-link-font-variant);font-weight:var(--page-footer-link-font-weight);text-decoration:var(--page-footer-link-text-decoration);text-decoration-color:var(--page-footer-link-text-decoration-color);text-transform:var(--page-footer-link-text-transform)}#page>footer .link:hover{background-color:var(--page-footer-link-active-background-color);color:var(--page-footer-link-active-color);font-family:var(--page-footer-link-active-font-family);font-size:var(--page-footer-link-active-font-size);font-style:var(--page-footer-link-active-font-style);font-variant:var(--page-footer-link-active-font-variant);font-weight:var(--page-footer-link-active-font-weight);text-decoration:var(--page-footer-link-active-text-decoration);text-decoration-color:var( --page-footer-link-active-text-decoration-color );text-transform:var(--page-footer-link-active-text-transform)}#page>header{background-color:var(--page-header-background-color);border-bottom:var(--page-header-border);color:var(--page-header-color);font-family:var(--page-header-font-family);font-size:var(--page-header-font-size);font-style:var(--page-header-font-style);font-variant:var(--page-header-font-variant);font-weight:var(--page-header-font-weight);text-decoration:var(--page-header-text-decoration);text-decoration-color:var(--page-header-text-decoration-color);text-transform:var(--page-header-text-transform)}#page>header .link{background-color:var(--page-header-link-background-color);color:var(--page-header-link-color);font-family:var(--page-header-link-font-family);font-size:var(--page-header-link-font-size);font-style:var(--page-header-link-font-style);font-variant:var(--page-header-link-font-variant);font-weight:var(--page-header-link-font-weight);text-decoration:var(--page-header-link-text-decoration);text-decoration-color:var(--page-header-link-text-decoration-color);text-transform:var(--page-header-link-text-transform)}#page>header .link:hover{background-color:var(--page-header-link-active-background-color);color:var(--page-header-link-active-color);font-family:var(--page-header-link-active-font-family);font-size:var(--page-header-link-active-font-size);font-style:var(--page-header-link-active-font-style);font-variant:var(--page-header-link-active-font-variant);font-weight:var(--page-header-link-active-font-weight);text-decoration:var(--page-header-link-active-text-decoration);text-decoration-color:var( --page-header-link-active-text-decoration-color );text-transform:var(--page-header-link-active-text-transform)}#page{background-color:var(--page-background-color);border:var(--page-border);border-radius:3px;box-shadow:var(--page-box-shadow);color:var(--page-color);display:grid;font-family:var(--page-font-family);font-size:var(--page-font-size);font-style:var(--page-font-style);font-variant:var(--page-font-variant);font-weight:var(--page-font-weight);grid-template-areas:"header" "body" "footer";grid-template-rows:min-content 1fr min-content;line-height:150%;margin:1em;max-width:calc(100vw - 2em);min-height:calc(100vh - 2em);padding:2em 4em;position:relative;text-decoration:var(--page-text-decoration);text-transform:var(--page-text-transform);width:40em}#page hr{border:none}#page hr:after{content:"* \a0* \a0*";display:block;text-align:center}#page page-skip-indicator{position:absolute;bottom:0;right:0}#page .fork p{display:flex;flex-direction:column;width:100%}#page .fork p .link{display:block;flex-grow:1;text-align:center;padding:.5em}#page .fork p .link+.link{border-top:var(--page-fork-divider-size) var(--page-fork-divider-style) var(--page-fork-divider-color)}#page .link{background-color:var(--page-link-background-color);color:var(--page-link-color);cursor:pointer;font-family:var(--page-link-font-family);font-size:var(--page-link-font-size);font-style:var(--page-link-font-style);font-variant:var(--page-link-font-variant);font-weight:var(--page-link-font-weight);text-decoration:var(--page-link-text-decoration);text-decoration-color:var(--page-link-text-decoration-color);text-transform:var(--page-link-text-transform)}#page .link:hover{background-color:var(--page-link-active-background-color);color:var(--page-link-active-color);font-family:var(--page-link-font-family);font-size:var(--page-link-font-size);font-style:var(--page-link-font-style);font-variant:var(--page-link-font-variant);font-weight:var(--page-link-font-weight);text-decoration:var(--page-link-text-decoration);text-decoration-color:var(--page-link-text-decoration-color);text-transform:var(--page-link-text-transform)}#page .small-caps{font-variant:small-caps;text-transform:lowercase}#page>footer{grid-area:footer}#page>header{grid-area:header}#page>article{display:flex;flex-direction:column;flex-grow:1;grid-area:body;justify-content:var(--page-current-passage-justify-content)}#page>error-handler{grid-area:body;position:relative;z-index:2}@media screen and (max-width: 768px){#page{margin:0;width:100vw;max-width:100vw;min-height:100vh;padding:1em}}.fade-in{opacity:0;animation:fade-in 1s ease-out forwards}.fade-out{animation:fade-in 1s ease-out reverse forwards}@keyframes fade-in{0%{opacity:0}to{opacity:1}}error-handler{display:none}error-handler.active{background:var(--color-red-1);color:var(--color-red-5);display:block;font-family:var(--font-system);font-size:max(90%,16px);padding:.5em;border-left:4px solid var(--color-red-2);position:relative;margin:1em 0;overflow:auto}error-handler pre{font-size:90%}error-handler a{color:var(--color-red-4)}error-handler button{appearance:none;background:none;border:none;color:var(--color-red-4);cursor:pointer;padding:0}external-fonts{display:none}page-skip{display:block}page-skip-indicator{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3e%09%3crect width='38' height='72' x='31' y='14' fill='%23fff' rx='4' /%3e%09%3ccircle cx='50' cy='50' r='28' fill='%23fff' /%3e%09%3crect%09%09width='30'%09%09height='64'%09%09x='35'%09%09y='18'%09%09fill='%23fff'%09%09stroke='%23000'%09%09stroke-width='2'%09%09rx='4'%09/%3e%09%3ccircle%09%09cx='50'%09%09cy='50'%09%09r='20'%09%09fill='%23fff'%09%09stroke='%23000'%09%09stroke-width='2'%09/%3e%09%3cpath%09%09stroke='%23000'%09%09stroke-linecap='round'%09%09stroke-width='2'%09%09d='M50 50V37'%09%3e%09%09%3canimateTransform%09%09%09attributeName='transform'%09%09%09begin='0s'%09%09%09dur='20s'%09%09%09from='0 50 50'%09%09%09repeatCount='indefinite'%09%09%09to='360 50 50'%09%09%09type='rotate'%09%09/%3e%09%3c/path%3e%09%3cpath%09%09stroke='%23000'%09%09stroke-linecap='round'%09%09stroke-width='2'%09%09d='M50 50h-8'%09%3e%09%09%3canimateTransform%09%09%09attributeName='transform'%09%09%09begin='0s'%09%09%09dur='120s'%09%09%09from='0 50 50'%09%09%09repeatCount='indefinite'%09%09%09to='360 50 50'%09%09%09type='rotate'%09%09/%3e%09%3c/path%3e%3c/svg%3e");background-size:contain;display:block;height:50px;opacity:0;pointer-events:none;transition:opacity .3s;width:50px}page-skip-indicator[active]{opacity:1}::view-transition-old(root),::view-transition-new(root){animation-duration:var(--page-transition-duration)}page-transition{display:block}:root{--oc-white: #ffffff;--oc-white-rgb: 255, 255, 255;--oc-black: #000000;--oc-black-rgb: 0, 0, 0;--oc-gray-0: #f8f9fa;--oc-gray-0-rgb: 248, 249, 250;--oc-gray-1: #f1f3f5;--oc-gray-1-rgb: 241, 243, 245;--oc-gray-2: #e9ecef;--oc-gray-2-rgb: 233, 236, 239;--oc-gray-3: #dee2e6;--oc-gray-3-rgb: 222, 226, 230;--oc-gray-4: #ced4da;--oc-gray-4-rgb: 206, 212, 218;--oc-gray-5: #adb5bd;--oc-gray-5-rgb: 173, 181, 189;--oc-gray-6: #868e96;--oc-gray-6-rgb: 134, 142, 150;--oc-gray-7: #495057;--oc-gray-7-rgb: 73, 80, 87;--oc-gray-8: #343a40;--oc-gray-8-rgb: 52, 58, 64;--oc-gray-9: #212529;--oc-gray-9-rgb: 33, 37, 41;--oc-red-0: #fff5f5;--oc-red-0-rgb: 255, 245, 245;--oc-red-1: #ffe3e3;--oc-red-1-rgb: 255, 227, 227;--oc-red-2: #ffc9c9;--oc-red-2-rgb: 255, 201, 201;--oc-red-3: #ffa8a8;--oc-red-3-rgb: 255, 168, 168;--oc-red-4: #ff8787;--oc-red-4-rgb: 255, 135, 135;--oc-red-5: #ff6b6b;--oc-red-5-rgb: 255, 107, 107;--oc-red-6: #fa5252;--oc-red-6-rgb: 250, 82, 82;--oc-red-7: #f03e3e;--oc-red-7-rgb: 240, 62, 62;--oc-red-8: #e03131;--oc-red-8-rgb: 224, 49, 49;--oc-red-9: #c92a2a;--oc-red-9-rgb: 201, 42, 42;--oc-pink-0: #fff0f6;--oc-pink-0-rgb: 255, 240, 246;--oc-pink-1: #ffdeeb;--oc-pink-1-rgb: 255, 222, 235;--oc-pink-2: #fcc2d7;--oc-pink-2-rgb: 252, 194, 215;--oc-pink-3: #faa2c1;--oc-pink-3-rgb: 250, 162, 193;--oc-pink-4: #f783ac;--oc-pink-4-rgb: 247, 131, 172;--oc-pink-5: #f06595;--oc-pink-5-rgb: 240, 101, 149;--oc-pink-6: #e64980;--oc-pink-6-rgb: 230, 73, 128;--oc-pink-7: #d6336c;--oc-pink-7-rgb: 214, 51, 108;--oc-pink-8: #c2255c;--oc-pink-8-rgb: 194, 37, 92;--oc-pink-9: #a61e4d;--oc-pink-9-rgb: 166, 30, 77;--oc-grape-0: #f8f0fc;--oc-grape-0-rgb: 248, 240, 252;--oc-grape-1: #f3d9fa;--oc-grape-1-rgb: 243, 217, 250;--oc-grape-2: #eebefa;--oc-grape-2-rgb: 238, 190, 250;--oc-grape-3: #e599f7;--oc-grape-3-rgb: 229, 153, 247;--oc-grape-4: #da77f2;--oc-grape-4-rgb: 218, 119, 242;--oc-grape-5: #cc5de8;--oc-grape-5-rgb: 204, 93, 232;--oc-grape-6: #be4bdb;--oc-grape-6-rgb: 190, 75, 219;--oc-grape-7: #ae3ec9;--oc-grape-7-rgb: 174, 62, 201;--oc-grape-8: #9c36b5;--oc-grape-8-rgb: 156, 54, 181;--oc-grape-9: #862e9c;--oc-grape-9-rgb: 134, 46, 156;--oc-violet-0: #f3f0ff;--oc-violet-0-rgb: 243, 240, 255;--oc-violet-1: #e5dbff;--oc-violet-1-rgb: 229, 219, 255;--oc-violet-2: #d0bfff;--oc-violet-2-rgb: 208, 191, 255;--oc-violet-3: #b197fc;--oc-violet-3-rgb: 177, 151, 252;--oc-violet-4: #9775fa;--oc-violet-4-rgb: 151, 117, 250;--oc-violet-5: #845ef7;--oc-violet-5-rgb: 132, 94, 247;--oc-violet-6: #7950f2;--oc-violet-6-rgb: 121, 80, 242;--oc-violet-7: #7048e8;--oc-violet-7-rgb: 112, 72, 232;--oc-violet-8: #6741d9;--oc-violet-8-rgb: 103, 65, 217;--oc-violet-9: #5f3dc4;--oc-violet-9-rgb: 95, 61, 196;--oc-indigo-0: #edf2ff;--oc-indigo-0-rgb: 237, 242, 255;--oc-indigo-1: #dbe4ff;--oc-indigo-1-rgb: 219, 228, 255;--oc-indigo-2: #bac8ff;--oc-indigo-2-rgb: 186, 200, 255;--oc-indigo-3: #91a7ff;--oc-indigo-3-rgb: 145, 167, 255;--oc-indigo-4: #748ffc;--oc-indigo-4-rgb: 116, 143, 252;--oc-indigo-5: #5c7cfa;--oc-indigo-5-rgb: 92, 124, 250;--oc-indigo-6: #4c6ef5;--oc-indigo-6-rgb: 76, 110, 245;--oc-indigo-7: #4263eb;--oc-indigo-7-rgb: 66, 99, 235;--oc-indigo-8: #3b5bdb;--oc-indigo-8-rgb: 59, 91, 219;--oc-indigo-9: #364fc7;--oc-indigo-9-rgb: 54, 79, 199;--oc-blue-0: #e7f5ff;--oc-blue-0-rgb: 231, 245, 255;--oc-blue-1: #d0ebff;--oc-blue-1-rgb: 208, 235, 255;--oc-blue-2: #a5d8ff;--oc-blue-2-rgb: 165, 216, 255;--oc-blue-3: #74c0fc;--oc-blue-3-rgb: 116, 192, 252;--oc-blue-4: #4dabf7;--oc-blue-4-rgb: 77, 171, 247;--oc-blue-5: #339af0;--oc-blue-5-rgb: 51, 154, 240;--oc-blue-6: #228be6;--oc-blue-6-rgb: 34, 139, 230;--oc-blue-7: #1c7ed6;--oc-blue-7-rgb: 28, 126, 214;--oc-blue-8: #1971c2;--oc-blue-8-rgb: 25, 113, 194;--oc-blue-9: #1864ab;--oc-blue-9-rgb: 24, 100, 171;--oc-cyan-0: #e3fafc;--oc-cyan-0-rgb: 227, 250, 252;--oc-cyan-1: #c5f6fa;--oc-cyan-1-rgb: 197, 246, 250;--oc-cyan-2: #99e9f2;--oc-cyan-2-rgb: 153, 233, 242;--oc-cyan-3: #66d9e8;--oc-cyan-3-rgb: 102, 217, 232;--oc-cyan-4: #3bc9db;--oc-cyan-4-rgb: 59, 201, 219;--oc-cyan-5: #22b8cf;--oc-cyan-5-rgb: 34, 184, 207;--oc-cyan-6: #15aabf;--oc-cyan-6-rgb: 21, 170, 191;--oc-cyan-7: #1098ad;--oc-cyan-7-rgb: 16, 152, 173;--oc-cyan-8: #0c8599;--oc-cyan-8-rgb: 12, 133, 153;--oc-cyan-9: #0b7285;--oc-cyan-9-rgb: 11, 114, 133;--oc-teal-0: #e6fcf5;--oc-teal-0-rgb: 230, 252, 245;--oc-teal-1: #c3fae8;--oc-teal-1-rgb: 195, 250, 232;--oc-teal-2: #96f2d7;--oc-teal-2-rgb: 150, 242, 215;--oc-teal-3: #63e6be;--oc-teal-3-rgb: 99, 230, 190;--oc-teal-4: #38d9a9;--oc-teal-4-rgb: 56, 217, 169;--oc-teal-5: #20c997;--oc-teal-5-rgb: 32, 201, 151;--oc-teal-6: #12b886;--oc-teal-6-rgb: 18, 184, 134;--oc-teal-7: #0ca678;--oc-teal-7-rgb: 12, 166, 120;--oc-teal-8: #099268;--oc-teal-8-rgb: 9, 146, 104;--oc-teal-9: #087f5b;--oc-teal-9-rgb: 8, 127, 91;--oc-green-0: #ebfbee;--oc-green-0-rgb: 235, 251, 238;--oc-green-1: #d3f9d8;--oc-green-1-rgb: 211, 249, 216;--oc-green-2: #b2f2bb;--oc-green-2-rgb: 178, 242, 187;--oc-green-3: #8ce99a;--oc-green-3-rgb: 140, 233, 154;--oc-green-4: #69db7c;--oc-green-4-rgb: 105, 219, 124;--oc-green-5: #51cf66;--oc-green-5-rgb: 81, 207, 102;--oc-green-6: #40c057;--oc-green-6-rgb: 64, 192, 87;--oc-green-7: #37b24d;--oc-green-7-rgb: 55, 178, 77;--oc-green-8: #2f9e44;--oc-green-8-rgb: 47, 158, 68;--oc-green-9: #2b8a3e;--oc-green-9-rgb: 43, 138, 62;--oc-lime-0: #f4fce3;--oc-lime-0-rgb: 244, 252, 227;--oc-lime-1: #e9fac8;--oc-lime-1-rgb: 233, 250, 200;--oc-lime-2: #d8f5a2;--oc-lime-2-rgb: 216, 245, 162;--oc-lime-3: #c0eb75;--oc-lime-3-rgb: 192, 235, 117;--oc-lime-4: #a9e34b;--oc-lime-4-rgb: 169, 227, 75;--oc-lime-5: #94d82d;--oc-lime-5-rgb: 148, 216, 45;--oc-lime-6: #82c91e;--oc-lime-6-rgb: 130, 201, 30;--oc-lime-7: #74b816;--oc-lime-7-rgb: 116, 184, 22;--oc-lime-8: #66a80f;--oc-lime-8-rgb: 102, 168, 15;--oc-lime-9: #5c940d;--oc-lime-9-rgb: 92, 148, 13;--oc-yellow-0: #fff9db;--oc-yellow-0-rgb: 255, 249, 219;--oc-yellow-1: #fff3bf;--oc-yellow-1-rgb: 255, 243, 191;--oc-yellow-2: #ffec99;--oc-yellow-2-rgb: 255, 236, 153;--oc-yellow-3: #ffe066;--oc-yellow-3-rgb: 255, 224, 102;--oc-yellow-4: #ffd43b;--oc-yellow-4-rgb: 255, 212, 59;--oc-yellow-5: #fcc419;--oc-yellow-5-rgb: 252, 196, 25;--oc-yellow-6: #fab005;--oc-yellow-6-rgb: 250, 176, 5;--oc-yellow-7: #f59f00;--oc-yellow-7-rgb: 245, 159, 0;--oc-yellow-8: #f08c00;--oc-yellow-8-rgb: 240, 140, 0;--oc-yellow-9: #e67700;--oc-yellow-9-rgb: 230, 119, 0;--oc-orange-0: #fff4e6;--oc-orange-0-rgb: 255, 244, 230;--oc-orange-1: #ffe8cc;--oc-orange-1-rgb: 255, 232, 204;--oc-orange-2: #ffd8a8;--oc-orange-2-rgb: 255, 216, 168;--oc-orange-3: #ffc078;--oc-orange-3-rgb: 255, 192, 120;--oc-orange-4: #ffa94d;--oc-orange-4-rgb: 255, 169, 77;--oc-orange-5: #ff922b;--oc-orange-5-rgb: 255, 146, 43;--oc-orange-6: #fd7e14;--oc-orange-6-rgb: 253, 126, 20;--oc-orange-7: #f76707;--oc-orange-7-rgb: 247, 103, 7;--oc-orange-8: #e8590c;--oc-orange-8-rgb: 232, 89, 12;--oc-orange-9: #d9480f;--oc-orange-9-rgb: 217, 72, 15}/*! reasonable colors v0.4.0 | MIT License | https://github.com/matthewhowell/reasonable-colors */:root{--color-gray-1: #f6f6f6;--color-gray-2: #e2e2e2;--color-gray-3: #8b8b8b;--color-gray-4: #6f6f6f;--color-gray-5: #3e3e3e;--color-gray-6: #222222;--color-rose-1: #fff7f9;--color-rose-2: #ffdce5;--color-rose-3: #ff3b8d;--color-rose-4: #db0072;--color-rose-5: #800040;--color-rose-6: #4c0023;--color-raspberry-1: #fff8f8;--color-raspberry-2: #ffdddf;--color-raspberry-3: #ff426c;--color-raspberry-4: #de0051;--color-raspberry-5: #82002c;--color-raspberry-6: #510018;--color-red-1: #fff8f6;--color-red-2: #ffddd8;--color-red-3: #ff4647;--color-red-4: #e0002b;--color-red-5: #830014;--color-red-6: #530003;--color-orange-1: #fff8f5;--color-orange-2: #ffded1;--color-orange-3: #fd4d00;--color-orange-4: #cd3c00;--color-orange-5: #752100;--color-orange-6: #401600;--color-cinnamon-1: #fff8f3;--color-cinnamon-2: #ffdfc6;--color-cinnamon-3: #d57300;--color-cinnamon-4: #ac5c00;--color-cinnamon-5: #633300;--color-cinnamon-6: #371d00;--color-amber-1: #fff8ef;--color-amber-2: #ffe0b2;--color-amber-3: #b98300;--color-amber-4: #926700;--color-amber-5: #523800;--color-amber-6: #302100;--color-yellow-1: #fff9e5;--color-yellow-2: #ffe53e;--color-yellow-3: #9c8b00;--color-yellow-4: #7d6f00;--color-yellow-5: #463d00;--color-yellow-6: #292300;--color-lime-1: #f7ffac;--color-lime-2: #d5f200;--color-lime-3: #819300;--color-lime-4: #677600;--color-lime-5: #394100;--color-lime-6: #222600;--color-chartreuse-1: #e5ffc3;--color-chartreuse-2: #98fb00;--color-chartreuse-3: #5c9b00;--color-chartreuse-4: #497c00;--color-chartreuse-5: #264500;--color-chartreuse-6: #182600;--color-green-1: #e0ffd9;--color-green-2: #72ff6c;--color-green-3: #00a21f;--color-green-4: #008217;--color-green-5: #004908;--color-green-6: #062800;--color-emerald-1: #dcffe6;--color-emerald-2: #5dffa2;--color-emerald-3: #00a05a;--color-emerald-4: #008147;--color-emerald-5: #004825;--color-emerald-6: #002812;--color-aquamarine-1: #daffef;--color-aquamarine-2: #42ffc6;--color-aquamarine-3: #009f78;--color-aquamarine-4: #007f5f;--color-aquamarine-5: #004734;--color-aquamarine-6: #00281b;--color-teal-1: #d7fff7;--color-teal-2: #00ffe4;--color-teal-3: #009e8c;--color-teal-4: #007c6e;--color-teal-5: #00443c;--color-teal-6: #002722;--color-cyan-1: #c4fffe;--color-cyan-2: #00fafb;--color-cyan-3: #00999a;--color-cyan-4: #007a7b;--color-cyan-5: #004344;--color-cyan-6: #002525;--color-powder-1: #dafaff;--color-powder-2: #8df0ff;--color-powder-3: #0098a9;--color-powder-4: #007987;--color-powder-5: #004048;--color-powder-6: #002227;--color-sky-1: #e3f7ff;--color-sky-2: #aee9ff;--color-sky-3: #0094b4;--color-sky-4: #007590;--color-sky-5: #00404f;--color-sky-6: #001f28;--color-cerulean-1: #e8f6ff;--color-cerulean-2: #b9e3ff;--color-cerulean-3: #0092c5;--color-cerulean-4: #00749d;--color-cerulean-5: #003c54;--color-cerulean-6: #001d2a;--color-azure-1: #e8f2ff;--color-azure-2: #c6e0ff;--color-azure-3: #008fdb;--color-azure-4: #0071af;--color-azure-5: #003b5e;--color-azure-6: #001c30;--color-blue-1: #f0f4ff;--color-blue-2: #d4e0ff;--color-blue-3: #0089fc;--color-blue-4: #006dca;--color-blue-5: #00386d;--color-blue-6: #001a39;--color-indigo-1: #f3f3ff;--color-indigo-2: #deddff;--color-indigo-3: #657eff;--color-indigo-4: #0061fc;--color-indigo-5: #00328a;--color-indigo-6: #001649;--color-violet-1: #f7f1ff;--color-violet-2: #e8daff;--color-violet-3: #9b70ff;--color-violet-4: #794aff;--color-violet-5: #2d0fbf;--color-violet-6: #0b0074;--color-purple-1: #fdf4ff;--color-purple-2: #f7d9ff;--color-purple-3: #d150ff;--color-purple-4: #b01fe3;--color-purple-5: #660087;--color-purple-6: #3a004f;--color-magenta-1: #fff3fc;--color-magenta-2: #ffd7f6;--color-magenta-3: #f911e0;--color-magenta-4: #ca00b6;--color-magenta-5: #740068;--color-magenta-6: #44003c;--color-pink-1: #fff7fb;--color-pink-2: #ffdcec;--color-pink-3: #ff2fb2;--color-pink-4: #d2008f;--color-pink-5: #790051;--color-pink-6: #4b0030}warning-list{background:var(--color-yellow-1);border-left:4px solid var(--color-yellow-2);color:var(--color-yellow-4);display:block;font-family:var(--font-system);padding:.5em}warning-list[hidden]{display:none}warning-list ul{list-style-type:none;margin:0;padding-left:0}inline-button{cursor:pointer}
 
-</style></head><body><state-css-variables><state-dark-theme-css-overrides><div id="backdrop"><page-skip><page-transition><div id="page" aria-live="polite"><header hidden></header><article></article><warning-list></warning-list><footer hidden></footer><error-handler></error-handler><page-skip-indicator></page-skip-indicator></div></page-transition></page-skip></div></state-dark-theme-css-overrides></state-css-variables><external-fonts></external-fonts><noscript>This requires JavaScript.</noscript></body><tw-storydata name="INFO 659" startnode="1" creator="Twine" creator-version="2.12.1" format="Chapbook" format-version="2.3.1" ifid="8C6197A5-13D1-4EDE-88F1-8DF61518C8CE" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">img {width: 50%; border-radius:50 px; float:left; position: static; margin-right: 50 px ; margin-bottom: 10px}</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-passagedata pid="1" name="Untitled Passage" tags="" position="650,200" size="100,100">[align center]
+</style></head><body><state-css-variables><state-dark-theme-css-overrides><div id="backdrop"><page-skip><page-transition><div id="page" aria-live="polite"><header hidden></header><article></article><warning-list></warning-list><footer hidden></footer><error-handler></error-handler><page-skip-indicator></page-skip-indicator></div></page-transition></page-skip></div></state-dark-theme-css-overrides></state-css-variables><external-fonts></external-fonts><noscript>This requires JavaScript.</noscript></body><tw-storydata name="INFO 659" startnode="1" creator="Twine" creator-version="2.12.1" format="Chapbook" format-version="2.3.1" ifid="8C6197A5-13D1-4EDE-88F1-8DF61518C8CE" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">img {width: 50%; border-radius:50 px; float:left; position: static; margin-right: 50 px ; margin-bottom: 10px}</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-passagedata pid="1" name="Untitled Passage" tags="" position="475,0" size="100,100">[align center]
 
-# Memorializing the Individual: Mapping Archetypes of the AIDS Crisis
+# Mapping Lifelines of the AIDS Crisis
 
 [continue]
 In 1981, a rare cancer was discovered in 41 homosexual men, which at the start of the AIDS crisis in New York City was named Gay-Related Immune Deficiency (GRID). As the disease began to spread faster, the homophobia throughout the city and country became extremely apparent, leaves those suffering from HIV/AIDS isolated and in many ways left for dead. By the end of the 90&#39;s, there had been 78,054 HIV/AIDS related deaths, spreading beyond the gay community. 
 
 
-[[The Map]]</tw-passagedata><tw-passagedata pid="2" name="The Map" tags="" position="650,350" size="100,100"># The Map and its Archetypes
+[[The Map]]</tw-passagedata><tw-passagedata pid="2" name="The Map" tags="" position="375,100" size="100,100"># The Map and its Archetypes
+
+This map exists to ground the connectedness of those that fought against the AIDS Crisis in NYC. Use the hypertext links to explore the woven narratives between the Doctor, Patient, Activist and Caretaker. Try clicking on images as links as well as the underlined words.
 
 [[The Doctor]] at [[St. Vincent Hospital-&gt;hospital]]
 
-[[The Patient]]
-
 [[The Activist]] at [[Wall St.-&gt;protest]]
 
-[[About the project-&gt;about]]</tw-passagedata><tw-passagedata pid="3" name="about" tags="" position="300,200" size="100,100"># About the Project
+[[The Caretaker]] at [[GMHC]] 
+
+[[The Patient]]
+
+[[About the project-&gt;about]]</tw-passagedata><tw-passagedata pid="3" name="about" tags="" position="375,0" size="100,100"># About the Project
 
 Today, in New York City there stands only two memorials recognizing the epidemic that was ignored for so many years by the government and institutions built to protect the people from these emergencies. St. Vincent&#39;s triangle, which stands near the hospital with it&#39;s own wing dedicated to HIV/AIDS patients that has since closed, the gathering place for activist organizations like ACT UP, and historically queer neighborhoods Greenwich Village and Chelsea, stands to honor all of those that have passed since the 80&#39;s. Hudson River Park holds the second memorial, a bench with the engraved quote, &quot;I can sail without wind, I can row without oars, but I cannot part from my friend without tears&quot;. While both of these give space for reflection on those that were lost and those that fought against the disease, they fail to recognize the individuality, each person involved and each person that was lost.
 
-Through this project, I hope to shine light on the individual, peeking into their lives and how this epidemic affected them, using a map to memorialize those that fought HIV/AIDS in New York City throughout the 80&#39;s and 90&#39;s.</tw-passagedata><tw-passagedata pid="4" name="The Patient" tags="" position="750,500" size="100,100"></tw-passagedata><tw-passagedata pid="5" name="The Activist" tags="" position="1125,500" size="100,100">[[ACT UP]] 
-</tw-passagedata><tw-passagedata pid="6" name="ACT UP" tags="" position="1125,700" size="100,100">{embed image: &#39;https://taliawhyte.com/wp-content/uploads/2014/11/act-up-haring.jpg&#39;}
+Through this project, I hope to shine light on the individual, peeking into their lives and how this epidemic affected them, using a map to memorialize those that fought HIV/AIDS in New York City throughout the 80&#39;s and 90&#39;s.
 
-</tw-passagedata><tw-passagedata pid="7" name="hospital" tags="" position="550,525" size="100,100"># St. Vincent&#39;s Hospital 
+[align right]
 
+{back link}</tw-passagedata><tw-passagedata pid="4" name="The Patient" tags="" position="325,275" size="100,100"># The Patient (1/4)
+
+**The Quilt
+/ 
+By Assoto Saint**
+
+this is not the fire island sand but molten lava
+we are burning you talk strange land i stalk
+cross-country fabric handsewn name panels sequins bulletins
+daily road of photographs painted [[resistance-&gt;The Activist]] flashes pennants
+albums whistle jockstrapped cats tuxedo stars t-shirt butterflies
+feather dolls leather bears patchworked lives cut three by short
+
+*joe / testimonies / counsel / [[memories-&gt;chosen family]] / lew / fantasies /
+it’s them / they were here / it’s them / they were here /*
+
+pinch myself no tv mixed media homo epidemic hemo [[quarantine-&gt;The Precautions]] 
+virus junkie the blood hiv test semen rockhudson kaposi’s cdc
+t-cells liberace pneumocystis bad blood terrydolan antibodies [[azt-&gt;uninsured]] 
+voodoo arc a 1721 africa roycohn opportunistic gmhc condoms nih
+always the blood michaelbennett willismith carriers gaetandugas
+asshole president commission syphilis positive safe sex vaccine
+
+*joe / testimonies / counsel / memories / lew / fantasies /
+it’s them / they were here / it’s them / they were here /*
+
+[[we might not make it-&gt;patient 2]] through the fog grids display epitaphs full
+circle headache grips art faint thunder the skies dark clouds
+perhaps kleenex cry sap strength bereavement project burdens
+horrific holocaust imagery in this tragedy 100% futile
+judeo-christianity infamy in this travesty [[100% fatal-&gt;care taker quote]] 
+our country ’tis of teflon gipper’s bushshit
+
+*joe / testimonies / counsel / memories / lew / fantasies /
+it’s them / they were here / it’s them / they were here /*
+
+[align right]
+ [[next-&gt;symptoms]] 
+ 
+ {back link}</tw-passagedata><tw-passagedata pid="5" name="The Activist" tags="" position="750,275" size="100,100"># The Activist (1/4)
+
+{embed image: &#39;https://media.npr.org/assets/img/2019/02/07/ap_8909141296-edit-5e33738676ded57b0c3daeeedb3a7b44d39057b9.jpg?s=1600&amp;c=85&amp;f=webp&#39;}
+
+HIV/AIDS not only held health risks, but social and identity-related risks as well, leaving those diagnosed in a uniquely challenging and isolated place. &quot;Social death&quot; transformed those who were &quot;good as dead&quot; to already dead, as if their lives were not worth fighting for. 
+
+The Activist is an essential part of this crisis, with a disease as deadly as HIV/AIDS targeting stigmatized groups such as queer people, people of color and those suffering from addiction. The Activist fought for the lives of others and often themselves to create lives past simple survival and succeeded in bringing the urgency of this disease past the communities it affected in order to provide life saving care and policies to the sick.
+
+[[ACT UP]] 
+
+[align right]
+ 
+ [[next-&gt;protest]] 
+ 
+ {back link}
+ </tw-passagedata><tw-passagedata pid="6" name="ACT UP" tags="" position="750,475" size="100,100"># AIDS Coalition to Unleash Power
+*The Activist (3/4)*
+This organization was formed in 1987, in order to fight for the recognition of AIDS and the assistance needs to combat the [[disease-&gt;symptoms]], such as research and [[lowered medical costs-&gt;not unlimited]] . 
+
+ACT UP held four different demontrations at [[Wall St-&gt;protest]] in order to disrupt the daily lives of those with the money and power to make change in the epidemic. They targeted Burroughs Wellcome, the company responsible for the drug, [[AZT-&gt;the drug]], the only drug on the market at that time that helped to slow the deadly course of the disease. With their demostration in 1989, chained to the balcony of the Stock Exchange, they were able to lower the prices of the drug. 
+
+[align right]
+ 
+ [[next-&gt;uninsured]] 
+ 
+ {back link}
+ </tw-passagedata><tw-passagedata pid="7" name="hospital" tags="" position="100,200" size="100,100"># St. Vincent&#39;s Hospital 
+*The Doctor (2/4)*
 
 {embed image: &#39;https://insideinside.org/wp-content/uploads/2022/02/St-Vincent-2.jpeg&#39;, alt: &#39;large white building with cars driving past&#39;}
-This hospital, which has since closed in 2010, was home to the first and largest AIDS ward on the East Coast, with its mission being to help the marginalized, even those that couldn&#39;t afford assistance. Although this was a Roman Catholic hospital, it was one of the few institutions that did not turn away AIDS patients. 
+
+This hospital, which has since closed in 2010, was home to the first and largest AIDS ward on the East Coast, with its mission being to help the marginalized, even those that couldn&#39;t [[afford assistance-&gt;uninsured]]. Although this was a Roman Catholic hospital, this made caring for gay men suffering from AIDS a challenge of healthcare professionals&#39; values.
+
+&quot;Many medical professionals, patients, lovers, friends, and family members had ambivalent feelings towards St. Vincent’s, remembered as much for its excellent and appreciated team of healthcare workers and staff as for its homophobic policies and overwhelming loss of life&quot; 
+
+Being a Catholic hospital, discussion of safe sex and condoms was looked down upon and was even restricted for some time, but even still, hospitals officials would turn a blind eye to [[condom-&gt;rubber in pocket]] distribution and sex education.
+
+Although this hospital stands out as an example of widespread care for patients, homophobia still permiated the halls, leading to demostrations such as a [[protest]] storming in due to a patient being kicked out for kissing his partner (which did lead to a change in policy and sensitivity training).
 
 
-&quot;Many medical professionals, patients, lovers, friends, and family members had ambivalent feelings towards St. Vincent’s, remembered as much for its excellent and appreciated team of healthcare workers and staff as for its homophobic policies and overwhelming loss of life&quot; (NYC LGBTQ Historical Sites Project)
+
+[align right]
+ 
+ {back link}</tw-passagedata><tw-passagedata pid="8" name="protest" tags="" position="750,375" size="100,100">[[The Activist]] 
+
+# Wall St. 
+*The Activist (2/4)*
+{embed image: &#39;https://www.nyclgbtsites.org/wp-content/uploads/2021/06/nypl.digitalcollections.510d47e4-3b4d-a3d9-e040-e00a18064a99.001.w.jpg&#39;}
+
+[[ACT UP]] held multiple demonstrations at Wall St., specifically targeting the financial district of New York City to pressure the pharmacutical companies into providing research for the epidemic and to fight against profitting off the sick paying thousands for healthcare. 
+
+The demonstrations, in 1987, 1989 and 1997, all chose this essential location for the same reason, to disrupt the daily lives of those free from the impact of HIV/AIDS. As the epidemic continued to be swept under the rug by politicians and profitable by healthcare companies, these protests existed to make this disease everyone&#39;s problem, bringing to light the suffering that occured while others turned a blind eye.
+
+[after 3 seconds]
+&quot;People weren&#39;t just chanting or carrying signs. They were blocking traffic with their bodies&quot;
 
 
-Although this hospital stands out as an example of thoughtful care for patients, homophobia still permiated the halls, leading to demostrations such as [[protest]] storming in due to a patient being kicked out for kissing his partner (which did lead to a change in policy and sensitivity training).
-
-[[care</tw-passagedata><tw-passagedata pid="8" name="protest" tags="" position="975,300" size="100,100">[[The Activist]] </tw-passagedata><tw-passagedata pid="9" name="The Doctor" tags="" position="150,400" size="100,100"># The Doctor
+[align right]
+ 
+ [[next-&gt;ACT UP]] 
+ 
+ {back link}
+ 
+ how to</tw-passagedata><tw-passagedata pid="9" name="The Doctor" tags="" position="100,100" size="100,100"># The Doctor (1/4)
 
 [[{embed image: &#39;https://omeka-yale-prod.s3.amazonaws.com/large/df501d97898d7df7fb658e143805aea6de2acc5b.jpg&#39;, alt: &#39;Newspaper from 1981, Stating, &quot;Rare Cancer Seen in 41 Homosexuals&#39;}-&gt;The Patient]]
 
- As HIV/AIDS (Human Immunodeficiency Virus/Acquired Immunodeficiency Syndrome) first began to spread in the 1980’s, doctors were tasked with fighting a disease that was completely unknown. Because the nature of the disease leads to a slew of complications, leaving the patient vulnerable to many different infections and illnesses, its [[symptoms]] were widely varied. This made diagnosing and understanding the disease very difficult. Additionally, the [[identities]] of those diagnosed with HIV/AIDS, often gay men or those suffering with addiction, and even more so people of color, this lead to discrimination and [[homophobia]] in healthcare services, leaving those in need left for dead. The doctor is a complicated figure, impacted by [[fear-&gt;gear]], care, hate and ----.</tw-passagedata><tw-passagedata pid="10" name="gear" tags="" position="175,600" size="100,100"># The (Precautions/Gear etc.)
+ As HIV/AIDS (Human Immunodeficiency Virus/Acquired Immunodeficiency Syndrome) first began to spread in the 1980’s in New York City, doctors were tasked with fighting a disease that was completely unknown. Because the nature of the disease leads to a slew of complications, leaving the patient vulnerable to many different infections and illnesses, its [[symptoms]] were widely varied. This made diagnosing and understanding the disease very difficult. Additionally, the [[identities-&gt;The Patient]] of those diagnosed with HIV/AIDS, often gay men or those suffering with addiction, and even more so people of color, lead to discrimination and [[homophobia]] in healthcare services, leaving those in need left for dead. The doctor is a complicated figure, impacted by both [[fear-&gt;The Precautions]] and care.
+ 
+[align right]
+ [[next-&gt;hospital]] 
+ 
+ {back link}</tw-passagedata><tw-passagedata pid="10" name="The Precautions" tags="" position="100,300" size="100,100"># The Precautions
+*The Doctor (3/4)*
 
 Because the disease was not yet understood, panic throughout the hospital was quelled by maximum precautions, leading to the highest form of physical barriers between patient and doctor. 
 
 But with physical distancing, at times only sliding a tray of food to a patient to avoid contact, this gave way to a sort of excusable [[homophobia]], allowing healthcare professionals to treat AIDS patients inhumanely in the name of medical safety. 
 
 [after 3 seconds]
-&quot;We wore total body gowns – everything was covered. We wore goggles, we wore masks, and we had covers over our heads, blue plastic full body garb, and gloves. That was the only way we went in to see those patients.&quot;</tw-passagedata><tw-passagedata pid="11" name="symptoms" tags="" position="350,550" size="100,100"># The Symptoms
+&quot;We wore total body gowns – everything was covered. We wore goggles, we wore masks, and we had covers over our heads, blue plastic full body garb, and gloves. That was the only way we went in to see those patients.&quot;
+
+[align right]
+ [[next-&gt;the drug]] 
+ {back link}</tw-passagedata><tw-passagedata pid="11" name="symptoms" tags="" position="325,375" size="100,100"># The Symptoms
+*The Patient (2/4)
 
 {embed image: &#39;https://images.squarespace-cdn.com/content/v1/5f7ca698b6ff8b4337bbfb3e/eb52a20d-afe5-474c-a1e8-911aedcc4501/Understanding+AIDS+Pamphlet+1988.png?format=500w&#39;, alt: &#39;pamphlet discussing AIDS education&#39;}
 
-“[[The Patient]] is particularly vulnerable to a slew of illnesses called “opportunistic infections” and is diagnosed with AIDS.”
+**“[[The Patient]] is particularly vulnerable to a slew of illnesses called “opportunistic infections” and is diagnosed with AIDS.”**
 
-Patients entered [[hospitals-&gt;hospital]] with symptoms like extreme dehydration, dirrhea and pneumonia, leading as far as cardiac failure and kidney failure. Because the disease was such a mystery, the causes of these symptoms and illnesses so inexplicable, experimental diagnostic techniques were used, such as retinal biopsies, swabbing the eye to test for illnesses, a practice virtually unheard of that can lead to further complications for the patient. Doctors could use methods like steriods or fighting the specific infection that took advantage of the compromised immune system, any care ws futile, with nothing truly fighting HIV/AIDS, until the FDA approved the first antiretroviral drug, [[azidothymidine-&gt; the drug]]
-</tw-passagedata><tw-passagedata pid="12" name="homophobia" tags="" position="350,800" size="100,100">[[The Patient]] 
-[[The Activist]] </tw-passagedata><tw-passagedata pid="13" name="Works Cited" tags="" position="950,750" size="100,100">The Doctor
+Patients entered [[hospitals-&gt;hospital]] with symptoms like extreme dehydration, diarrhea and pneumonia, leading as far as kidney failure or [[cardiac failure-&gt;Patient 1 quote]]. Because the disease was such a mystery, the causes of these symptoms and [[illnesses-&gt;patient 3]]  so inexplicable, experimental diagnostic techniques were used, such as retinal biopsies, swabbing the eye to test for illnesses, a practice virtually unheard of that can lead to further complications for the patient. 
+
+Doctors could use methods like steriods or fighting the specific infection that took advantage of the compromised immune system, but any care was futile, with nothing truly fighting HIV/AIDS, until the FDA approved the first antiretroviral drug, [[azidothymidine-&gt;the drug]].
+
+[align right]
+ 
+  [[next-&gt;homophobia]] 
+ 
+ {back link}</tw-passagedata><tw-passagedata pid="12" name="homophobia" tags="" position="325,475" size="100,100"># Homophobia
+*The Patient (3/4)*
+
+The homophobia that came with AIDS being misunderstood as a &#39;gay cancer&#39; lead to serious challenges for [[patients-&gt;The Patient]], not only impacting their [[care-&gt;hospital]], but also their employment, housing and family life. Men could be outed by their diagnoses, ostrasizing them from their families, leaving them to create their own [[chosen family]]. Being outed as gay could also impact their employment, and even employed, many people suffering from AIDS were employed without [[health insurance-&gt;uninsured]], making care astronomically expensive. Partners of those with AIDS could even be [[evicted]] from their homes after their death, as gay marriage was not legal and so their partnership would go unrecognized.
+
+
+[align right]
+ [[next-&gt;evicted]] 
+ 
+ {back link}</tw-passagedata><tw-passagedata pid="13" name="Works Cited" tags="" position="900,950" size="100,100">[[The Doctor]]
 https://www.nycaidsmemorial.org/timeline
+plague
 
-The Gear</tw-passagedata><tw-passagedata pid="14" name="identities" tags="" position="75,775" size="100,100"></tw-passagedata><tw-passagedata pid="15" name=" the drug" tags="" position="575,775" size="100,100">1987, six years after the first known cases in New York City: 
+[[hospital]]
+(NYC LGBTQ Historical Sites Project)
+plague
+finest hour
+
+[[The Precautions]] 
+plague
+
+[[homophobia]] 
+plague
+stop aids evictions
+
+[[symptoms]] 
+plague
+
+[[the drug]] 
+plague
+
+[[uninsured]] 
+historic sites project
+
+[[protest]]
+lgbt sites project-wall st
+
+[[live]] MPAP
+sites 
+
+[[not unlimited]] 
+how to
+
+[[patient 3]] 
+how to</tw-passagedata><tw-passagedata pid="14" name="the drug" tags="" position="100,400" size="100,100"># The Drug
+*The Doctor (4/4)*
+
+1987, six years after the first known cases in New York City: 
 
 [after 1 second]
 
 “Oh my God, it was like a miracle. All of a sudden you would give [[people-&gt;The Patient]] a pill and they would live. It was really amazing. . .I had never been in something as dramatic as that. It was like when penicillin was invented. It was amazing.”
 
 [after 3 seconds]
-“I was in a clinic that was able to dispense it and had a bunch, so I had access to it, but no, it was not unlimited. I had a limited amount to give and if you ran out, you were just out of luck. People who had insurance were O.K., but it’s all the [[uninsured]] or underinsured that had trouble.”</tw-passagedata><tw-passagedata pid="16" name="uninsured" tags="" position="700,650" size="100,100">[[{embed image: &#39;https://www.nyclgbtsites.org/wp-content/uploads/2021/06/ACT-UP-STOCK-EXCHANGE-2.jpg&#39;}-&gt;something]]</tw-passagedata><tw-passagedata pid="17" name="something" tags="" position="725,850" size="100,100"></tw-passagedata></tw-storydata></html>
+“I was in a clinic that was able to dispense it and had a bunch, so I had access to it, but no, it was [[not unlimited]]. I had a limited amount to give and if you ran out, you were just out of luck. People who had insurance were O.K., but it’s all the [[uninsured]] or underinsured that had trouble.”
+
+[align right]
+ 
+ {back link}</tw-passagedata><tw-passagedata pid="15" name="uninsured" tags="" position="750,575" size="100,100"># AZT
+*The Activist (4/4)*
+
+{embed image: &#39;https://www.nyclgbtsites.org/wp-content/uploads/2021/06/ACT-UP-STOCK-EXCHANGE-2.jpg&#39;}
+
+&quot;Seven AIDS [[activists-&gt;The Activist]]  were arrested yesterday after five of them chained themselves to a banister at the New York Stock Exchange to protest the high cost of the drug AZT&quot;
+
+[align right]
+ 
+ {back link}</tw-passagedata><tw-passagedata pid="16" name="rubber in pocket" tags="" position="200,825" size="100,100">[[{embed image: &#39;https://posterhouse.org/wp-content/uploads/2025/06/PH.7707-806x1024.jpg&#39;}-&gt;GMHC]]</tw-passagedata><tw-passagedata pid="17" name="Patient 1 quote" tags="" position="200,225" size="100,100">[after 1 second]
+*&quot;He was saying that if I was going to be lucky I&#39;d have six months to maybe two years of life left&quot;*
+
+[after 3 seconds]
+*&quot;I was so mad with hearing this news — so angry at [[the doctor-&gt;The Doctor]]  — I thought the one best way to protest would be to light up a cigarette and just smoke it with as much pleasure as I could find&quot;*
+ 
+ how to
+ 
+[align right]
+ 
+ {back link}
+ </tw-passagedata><tw-passagedata pid="18" name="patient 2" tags="" position="500,800" size="100,100">[after 1 second]
+&quot;I don&#39;t want to write my will! I want a [[cure-&gt;ACT UP]]!&quot;
+
+</tw-passagedata><tw-passagedata pid="19" name="patient 3" tags="" position="225,350" size="100,100"># Patient 1
+
+[after 2 seconds]
+*&quot;All around him fellow gay men were suddenly falling sick with horrific [[symptoms]] — skin cancer, extreme weight loss, incontinence. [[Hospitals-&gt;hospital]] were turning them away. Employers were denying them [[benefits-&gt;uninsured]].&quot;*
+
+[align right]
+ 
+ {back link}</tw-passagedata><tw-passagedata pid="20" name="The Caretaker" tags="" position="550,125" size="100,100">
+# The Caretaker (1/4)
+
+{embed image: &#39;https://www.nlm.nih.gov/exhibition/aidsephemera/images/life_savers.gif&#39;}
+
+Throughout the epidemic, all types of care were necessary, especially outside of the [[hospital]]. While families are stereotypically those that care for their sick relatives, many of [[those sick with AIDS-&gt;The Patient]] were gay men, at a time when being honest about their sexuality wasn&#39;t always an option. A person&#39;s [[chosen family]] became essential in surviving for as long as possible. The [[caretaker]] is a figure that took on the whole of survival, not just healthcare, but all the [[resources-&gt;GMHC]] needed to [[live]].
+
+
+
+
+
+
+[align right]
+ 
+ [[next-&gt;GMHC]] 
+ 
+ {back link}
+ 
+ 
+ </tw-passagedata><tw-passagedata pid="21" name="not unlimited" tags="" position="625,650" size="100,100"># Roadblocks
+
+*&quot;So they took it upon themselves to figure out the specific roadblocks in government policy and clinical trials that stood in the way of what [[ACT UP]] wanted most: [[a cure-&gt;the drug]]. Then they unleashed their rage to force the decision-makers to hear ACT UP&#39;s solutions.&quot;*
+
+[align right]
+ 
+ {back link}
+ </tw-passagedata><tw-passagedata pid="22" name="chosen family" tags="" position="525,475" size="100,100">*The Caretaker (4/4)
+What we have
+to cherish is not only
+what we can recall of how
+things were before the plague,
+but how we each responded
+once it started. People
+have been great to me.
+An avalanche of love
+has come my way
+since I got sick, and not
+just moral support.
+
+g-9
+[align right]
+ 
+ {back link}
+ </tw-passagedata><tw-passagedata pid="23" name="GMHC" tags="" position="525,250" size="100,100"># GMHC
+*The Caretaker (2/4)*
+
+{embed image: &#39;https://gmhc.org/wp-content/uploads/2020/10/1984_800.jpg&#39;}
+
+The Gay Man&#39;s Health Crisis, founded in 1982, provided essential resources to the AIDS-positive community, extending past health services into assistance that helped people continue to live their lives as fully as possible. They created safe sex resources, like zines and comics, emotional support and fundraising for research and public education to fight stigma. 
+
+&quot;They took control of [[everything-&gt;care taker quote]]. . . They visited the men at home. They worked as social workers and like family to the gay men who didn’t have family&quot; 
+
+plague
+[align right]
+ 
+ [[next-&gt;live]] 
+ 
+ {back link}
+ </tw-passagedata><tw-passagedata pid="24" name="live" tags="" position="525,375" size="100,100"># The Manhattan Plaza AIDS Project
+*The Caretaker 3/4)*
+
+{embed image: &#39;https://www.nyclgbtsites.org/wp-content/uploads/2022/11/MP_3.jpg&#39;}
+
+grew its services to provide educational programming, counseling, information about treatments and therapies, and legal services, expanding operations to other buildings and even at-home care.
+
+The Manhattan Plaza, 400 W 43rd st, started as a simple apartment complex, mainly rented by middle and low income families, with 70% working in the arts, but as the AIDS crisis began the tenants created the Manhattan Plaza AIDS Project. This cooperative helped to provide services like cleaning, planning doctor&#39;s appointments and [[emotional support-&gt;satisfying]]  for those living in the complex. This sort of care was essential for patients that were suffering outside of the hospital.
+
+They also expanded their care to sex and AIDS education, legal services and counseling, surpassing the basic survival needs and helping to fulfill diagosed people in a more well rounded way, improving their lives past simply surviving.
+[align right]
+ 
+ [[next-&gt;chosen family]] 
+ 
+ {back link}
+ </tw-passagedata><tw-passagedata pid="25" name="evicted" tags="" position="325,575" size="100,100">#Eviction
+*The Patient (4/4)*
+{embed image: &#39;https://muse.jhu.edu/article/941719/image/fig01?format=thumb&#39;}
+
+Michael Brown lived with his partner Robert Hayes in their Chelsea apartment for eight years, but when Hayes passed away from AIDS, Michael Brown was evicted from his home with 10 days to find a new place to live. This was because only his partner was on the lease, and their relationship, though very much established, was not recognized as a true legal partnership.
+
+This treatment was all too common throughout the AIDS crisis, as homophobia and the disease intertwined to perpetuate further suffering for those that had lost a loved one, as they were not considered [[family--
+
+[align right]
+
+ {back link}</tw-passagedata><tw-passagedata pid="26" name="care taker quote" tags="" position="650,325" size="100,100">*&quot;I don&#39;t have time to go yell at [[politicians-&gt;protest]]. I&#39;ve got to diaper somebody. I&#39;ve got to create a legal services program to keep people from being [[evicted]].&quot;*
+
+how to
+
+[align right]
+
+{back link}</tw-passagedata><tw-passagedata pid="27" name="satisfying" tags="" position="425,350" size="100,100">&quot;But it was never satisfying, because whatever help we were providing was really temporary. We lost [[everybody-&gt;The Patient]].&quot;
+
+how to</tw-passagedata><tw-passagedata pid="28" name="Untitled Passage 3" tags="" position="375,850" size="100,100">[after 1 second]
+
+*&quot;They would [[storm-&gt;protest]] people&#39;s offices with fake blood and cover people&#39;s computers with it,&quot; he says. &quot;They locked themselves to politicians&#39; desks. At one point, they barged into a meeting of a [[pharmaceutical-&gt;the drug]] company and turned over the shrimp cocktail tables.&quot;*
+
+how to</tw-passagedata><tw-passagedata pid="29" name="g-9 2" tags="" position="1000,500" size="100,100"># G-9 
+By Tim Dlugos (2/4)
+
+His mother hands me
+a paper cup with pills:
+leucovorin, Zovirax,
+and AZT. “Henry
+wanted you to have these,”
+she sneers. “Take all
+you want, for all the good
+they’ll do.”
+
+[[next-&gt;g-9 3]] </tw-passagedata><tw-passagedata pid="30" name="g-9 1" tags="" position="925,300" size="100,100"># G-9 
+By Tim Dlugos (1/4)
+
+My first time here on G-9,
+the AIDS ward, the cheery
+D &amp; D Building intentionality
+of the decor made me feel
+like jumping out a window.
+
+Nor did it
+help to have the biggest queen
+on the nursing staff
+clap his hands delightedly
+and welcome me to AIDS-land.
+I wanted to drop
+dead immediately.
+
+[[next-&gt;g-9 2]] </tw-passagedata><tw-passagedata pid="31" name="g-9 3" tags="" position="1075,275" size="100,100"># G-9 
+By Tim Dlugos (3/4)
+
+Last week I made a list
+of all my friends who&#39;ve died
+or who are living and infected.
+Every day since, I&#39;ve remembered
+someone I forgot to list.
+
+[[next-&gt;g-9 4]] </tw-passagedata><tw-passagedata pid="32" name="Untitled Passage 8" tags="" position="1150,650" size="100,100">The Centers for Disease Control and Prevention estimates with climbing HIV diagnosis rates, &quot;half of black gay men and a quarter of Latino gay men [will] be diagnosed with [HIV] during their lifetime.&quot; Risk of HIV/AIDS infection is particularly high in the southern and southeastern U.S., with black men who have sex with men at the greatest risk for infection.
+
+The War on Drugs and mass incarceration exacerbated the HIV/AIDS crisis, as black and Latinx individuals convicted for minor drug offenses were at the greatest risk for HIV exposure, given already-elevated rates of HIV/AIDS in their home communities.
+(AIDS activism)</tw-passagedata><tw-passagedata pid="33" name="g-9 4" tags="" position="1150,500" size="100,100"># G-9 
+By Tim Dlugos (4/4)
+
+I’m standing
+on a moving sidewalk
+headed for the dark
+or light, whatever’s there.</tw-passagedata><tw-passagedata pid="34" name="caretaker" tags="" position="425,225" size="100,100">[align left]
+[[*Bath Curtain*-&gt;The Patient]] by Hugh Steers 1992
+
+{embed image: &#39;https://d3i6fh83elv35t.cloudfront.net/newshour/app/uploads/2017/07/AH010-Hugh-Steers-Bath_Curtain-1992.jpg&#39;}
+</tw-passagedata></tw-storydata></html>
